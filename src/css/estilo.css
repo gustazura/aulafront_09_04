@@ -1,0 +1,14 @@
+#titulo1 {
+    color: green;
+}
+
+#titulo2 {
+    color:red;
+    font-size: 20px;
+}
+
+.card {
+    color: purple;
+    font-size: 40px;
+    font-family: arial;
+}
